@@ -3,6 +3,7 @@ import React from "react";
 import H from "../../text/H";
 import Typewriter from "../../text/Typewriter";
 import P from "../../text/P";
+import Link from "next/link";
 
 export default function MainHome() {
   return (
@@ -54,12 +55,18 @@ export default function MainHome() {
 
           {/* Action Buttons */}
           <div className="flex flex-wrap items-center gap-4">
-            <button className="px-6 py-3 rounded-lg bg-[var(--colour-red)] hover:opacity-90 text-white font-medium transition cursor-pointer">
+            <Link
+              href={"/product"}
+              className="px-6 py-3 rounded-lg bg-[var(--colour-red)] hover:opacity-90 text-white font-medium transition cursor-pointer"
+            >
               Free Demo
-            </button>
-            <button className="px-6 py-3 rounded-lg border border-white/40 hover:bg-white/10 text-white font-medium transition cursor-pointer">
+            </Link>
+            <Link
+              href={"/contactus"}
+              className="px-6 py-3 rounded-lg border border-white/40 hover:bg-white/10 text-white font-medium transition cursor-pointer"
+            >
               Contact Us
-            </button>
+            </Link>
           </div>
         </div>
       </div>

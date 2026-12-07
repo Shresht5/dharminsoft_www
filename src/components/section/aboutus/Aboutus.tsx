@@ -33,7 +33,6 @@ export default function AboutUsSection() {
             <H className="font-[family-name:var(--font-unique)] text-[var(--colour-red)] uppercase tracking-wider text-sm font-semibold">
               About DharminSoft
             </H>
-
             <H
               size="40px"
               className="font-[family-name:var(--font-serif)] text-3xl md:text-5xl font-bold leading-tight"

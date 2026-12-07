@@ -1,5 +1,6 @@
 import H from "@/components/text/H";
 import Image from "next/image";
+import Link from "next/link";
 
 const products = [
   {
@@ -10,6 +11,7 @@ const products = [
     image:
       "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?_gl=1*ekb5mp*_ga*MTI2MTIzNTk5OS4xNzk0NjI0OTQ1*_ga_8JE65Q40S6*czE3OTQ2Mjc4MjgkbzIkZzEkdDE3OTQ2Mjc5NDAkajM2JGwwJGgw",
     alt: "ERP Enterprise Resource Planning dashboard",
+    href: "https://drive.google.com/file/d/1ndiwPE35FwF4_qH7ChhZvo5cRPH1jUHE/view?usp=drive_link",
   },
   {
     tag: "Operations & Workflow",
@@ -19,6 +21,7 @@ const products = [
     image:
       "https://images.pexels.com/photos/38519/macbook-laptop-ipad-apple-38519.jpeg?_gl=1*12l1db5*_ga*MTI2MTIzNTk5OS4xNzk0NjI0OTQ1*_ga_8JE65Q40S6*czE3OTQ2Mjc4MjgkbzIkZzEkdDE3OTQ2Mjc5OTMkajUxJGwwJGgw",
     alt: "Business management system analytics",
+    href: "https://drive.google.com/file/d/1WNr_KQ_iBjokAZ6lHEOqB2K4Oa-HPadL/view?usp=drive_link",
   },
   {
     tag: "Online Storefront",
@@ -28,6 +31,7 @@ const products = [
     image:
       "https://images.pexels.com/photos/16052344/pexels-photo-16052344.jpeg?_gl=1*2yfr67*_ga*MTI2MTIzNTk5OS4xNzk0NjI0OTQ1*_ga_8JE65Q40S6*czE3OTQ2Mjc4MjgkbzIkZzEkdDE3OTQ2MjgxMzUkajYwJGwwJGgw",
     alt: "E-commerce online store platform",
+    href: "https://luxeloom.dharminsoft.site/",
   },
   {
     tag: "Digital Presence",
@@ -37,6 +41,7 @@ const products = [
     image:
       "https://images.pexels.com/photos/8524940/pexels-photo-8524940.jpeg?_gl=1*1gmybue*_ga*MTI2MTIzNTk5OS4xNzk0NjI0OTQ1*_ga_8JE65Q40S6*czE3OTQ2Mjc4MjgkbzIkZzEkdDE3OTQ2MjgxODckajgkbDAkaDA.",
     alt: "Modern company website design",
+    href: "https://framecraftstudio.dharminsoft.site/",
   },
 ];
 
@@ -98,9 +103,13 @@ export default function ProductsSection() {
                   </p>
 
                   <div className="pt-2">
-                    <button className="px-6 py-2.5 rounded-lg bg-[var(--colour-red)] hover:opacity-90 text-white font-medium text-sm transition cursor-pointer">
+                    <Link
+                      href={product.href}
+                      target="_blank"
+                      className="px-6 py-2.5 rounded-lg bg-[var(--colour-red)] hover:opacity-90 text-white font-medium text-sm transition cursor-pointer"
+                    >
                       Demo
-                    </button>
+                    </Link>
                   </div>
                 </div>
               </div>

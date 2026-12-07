@@ -1,10 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: "export",
+
   reactCompiler: true,
+
   turbopack: {
     rules: {
       "*.css": {
@@ -13,11 +13,13 @@ const nextConfig: NextConfig = {
       },
     },
   },
+
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "*",
+        hostname: "**",
         pathname: "/**",
       },
     ],

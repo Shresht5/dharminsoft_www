@@ -5,6 +5,7 @@ import Footer from "@/components/section/Footer";
 import SubFooter from "@/components/section/SubFooter";
 import NavBar from "@/components/section/NavBar";
 import AboutUsSection from "@/components/section/aboutus/Aboutus";
+import MainAbout from "@/components/section/aboutus/MainAbout";
 
 export default function AboutUs() {
   return (
@@ -18,6 +19,9 @@ export default function AboutUs() {
 
       <Section colour="--colour-back">
         <NavBar />
+      </Section>
+      <Section colour="--colour-back">
+        <MainAbout />
       </Section>
 
       <Section colour="--colour-back">

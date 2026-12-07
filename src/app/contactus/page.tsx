@@ -5,6 +5,7 @@ import Footer from "@/components/section/Footer";
 import SubFooter from "@/components/section/SubFooter";
 import NavBar from "@/components/section/NavBar";
 import Contactus from "@/components/section/contactus/Contactus";
+import MainContact from "@/components/section/contactus/MainContac";
 
 export default function ContactUs() {
   return (
@@ -18,6 +19,10 @@ export default function ContactUs() {
 
       <Section colour="--colour-back">
         <NavBar />
+      </Section>
+
+      <Section colour="--colour-back">
+        <MainContact />
       </Section>
 
       <Section colour="--colour-back">
